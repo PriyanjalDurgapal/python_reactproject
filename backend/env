@@ -1,6 +1,0 @@
-SECRET_KEY=LyXxNfNlmpyBNj0_hgTKtEps7XhfEbnyxVkI5lhIfws8yl55iSMRPLv4Un1C2hpE
-DATABASE_URL=sqlite:///backend/app.db # for docker
-# DATABASE_URL=sqlite:///backend/app.db # for local
-CORS_ORIGINS=https://localhost:3000,http://127.0.0.1:3000
-ACCESS_TOKEN_EXPIRE_MINUTES=1440
-LOG_LEVEL=DEBUG
