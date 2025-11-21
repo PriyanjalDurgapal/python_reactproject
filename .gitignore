@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+.DS_Store
+.venv/
+venv/
+coverage/
+*.log
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+backend/app.db
+.env
+.env.*
